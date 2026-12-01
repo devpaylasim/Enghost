@@ -41,7 +41,7 @@ class _OnlineStatusWidgetState extends State<OnlineStatusWidget> {
   double? get height => bind.isIncomingOnly() ? null : em * 3;
 
   void onUsePublicServerGuide() {
-    const url = "https://rustdesk.com/pricing";
+    const url = "https://enghost.com.tr";
     canLaunchUrlString(url).then((can) {
       if (can) {
         launchUrlString(url);
@@ -653,6 +653,25 @@ class _ConnectionPageState extends State<ConnectionPage>
                   ),
                 ),
               ]),
+            ),
+            const SizedBox(height: 10),
+            Align(
+              alignment: Alignment.centerRight,
+              child: InkWell(
+                onTap: () async {
+                  const url = "https://enghost.com.tr";
+                  if (await canLaunchUrlString(url)) {
+                    await launchUrlString(url);
+                  }
+                },
+                child: const Text(
+                  "enghost.com.tr",
+                  style: TextStyle(
+                    fontSize: 12,
+                    decoration: TextDecoration.underline,
+                  ),
+                ),
+              ),
             ),
           ],
         ),
