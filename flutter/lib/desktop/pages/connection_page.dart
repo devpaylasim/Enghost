@@ -162,7 +162,7 @@ class _OnlineStatusWidgetState extends State<OnlineStatusWidget> {
               ? translate("connecting_status")
               : stateGlobal.svcStatus.value == SvcStatus.notReady
                   ? translate("not_ready_status")
-                  : translate('Ready'),
+                  : "Enghost 7/24 Teknik Destek Hattı - Hazır", // Değiştirilen satır
       style: TextStyle(fontSize: em),
     );
   }
